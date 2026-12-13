@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SDG 3: Local Health Post &amp; Vaccine Guide</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main Navigation">
+      <span class="logo">SDG 3 Health Post Info</span>
+      <ul class="nav-links">
+        <li><a href="#info-note">Service Rules</a></li>
+        <li><a href="#directory">Health Posts</a></li>
+        <li><a href="#feedback">Complaints &amp; Suggestions</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero">
+      <h1>Local Health Post &amp; Vaccine Guide</h1>
+      <p>Clear schedules for vaccines, on-duty staff availability, opening hours, and locations (UN SDG 3).</p>
+    </div>
+  </header>
+
+  <main>
+    <!-- Community Info Box Based on Field Notes -->
+    <section id="info-note" class="info-banner" aria-label="How Local Health Posts Operate">
+      <h2>How Local Health Posts Operate</h2>
+      <div class="info-grid">
+        <div class="info-card">
+          <strong>Childbirth / Delivery Duty Only:</strong>
+          <span>Health Posts do not have ambulances and do not take other emergency cases. On-duty ANM staff respond to childbirth cases only.</span>
+        </div>
+        <div class="info-card">
+          <strong>Vaccines, Polio &amp; Vitamin A:</strong>
+          <span>Routine child vaccines and missed-dose catch-ups follow fixed monthly ward dates listed on each Health Post card below.</span>
+        </div>
+        <div class="info-card">
+          <strong>Opening Hours &amp; Duty Staff:</strong>
+          <span>General outpatient checkups run Sunday–Friday (10:00 AM – 4:00 PM) with on-duty Health Assistants (HA) and nurses (ANM).</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Health Post Directory -->
+    <section id="directory" class="directory-section">
+      <h2>Health Posts, Duty Staff &amp; Vaccine Schedules</h2>
+
+      <div id="summary-panel" class="summary-panel" aria-live="polite">
+        Loading local health posts...
+      </div>
+
+      <div class="controls">
+        <div class="control-group">
+          <label for="search-input">Search ward, health post, or vaccine:</label>
+          <input type="text" id="search-input" placeholder="e.g. Chapali, Polio, ANM, Ward 2..." />
+        </div>
+
+        <div class="control-group">
+          <label for="category-filter">Filter by Health Post type:</label>
+          <select id="category-filter">
+            <option value="all">All Health Posts</option>
+            <option value="Birthing & OPD Health Post">Birthing &amp; OPD Health Post</option>
+            <option value="General OPD Health Post">General OPD Health Post</option>
+            <option value="Immunization & OPD Health Post">Immunization &amp; OPD Health Post</option>
+          </select>
+        </div>
+
+        <div class="control-group">
+          <label for="sort-select">Sort by open hours/day:</label>
+          <select id="sort-select">
+            <option value="default">Default Order</option>
+            <option value="desc">Longest Open Hours First</option>
+            <option value="asc">Shortest Open Hours First</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="cards-container" class="cards-grid"></div>
+      <p id="status-message" class="status-message" role="status"></p>
+    </section>
+
+    <!-- Community Complaints, Suggestions & Duty Updates Form -->
+    <section id="feedback" class="form-section">
+      <h2>Complaints, Suggestions &amp; Health Post Updates</h2>
+      <p class="section-note">Share complaints about missing vaccine info, absent duty staff, or add a Health Post update for your ward.</p>
+
+      <form id="place-form" novalidate>
+        <div class="form-group">
+          <label for="entry-type">Submission Type *</label>
+          <select id="entry-type" required>
+            <option value="Complaint / Suggestion">Complaint or Suggestion</option>
+            <option value="Birthing & OPD Health Post">Add Birthing &amp; OPD Health Post</option>
+            <option value="General OPD Health Post">Add General OPD Health Post</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="place-name">Health Post Name *</label>
+          <input type="text" id="place-name" placeholder="e.g. Chapali Bhadrakali Health Post" required />
+          <small class="error-text" id="error-name"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="place-ward">Ward / Area *</label>
+          <input type="text" id="place-ward" placeholder="e.g. Ward 2, Chapali" required />
+          <small class="error-text" id="error-ward"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="place-hours">Open Hours Per Day (Number) *</label>
+          <input type="number" id="place-hours" min="1" max="24" value="6" required />
+          <small class="error-text" id="error-hours"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="place-details">Complaint, Suggestion, or Duty/Vaccine Details *</label>
+          <textarea id="place-details" rows="3" placeholder="e.g. Duty board did not list today's nurse, or need clarity on Polio date..." required></textarea>
+          <small class="error-text" id="error-details"></small>
+        </div>
+
+        <button type="submit" class="btn-primary">Submit &amp; Display</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Web Technology Assignment 1 | UN SDG 3 Local Health Post Transparency Project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
