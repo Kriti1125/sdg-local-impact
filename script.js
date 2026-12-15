@@ -136,7 +136,8 @@ const renderCards = (items) => {
             </div>
             <div class="card-actions">
               <a
-                href="${locationLink}"
+           href="${'https://google.com' + '/maps?q=' + encodeURIComponent(name + ' ' + ward)}"
+
                 target="_blank"
                 rel="noopener noreferrer"
                 class="map-link"
