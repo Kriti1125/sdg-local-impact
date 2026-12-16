@@ -317,11 +317,24 @@ const renderStaffLog = () => {
       healthPost.toLowerCase().includes(searchTerm);
     const matchesStatus = statusFilter === "all" || status === statusFilter;
     return matchesSearch && matchesStatus;
-  })
+  });
+  tbody.innerHTML = filtered.map(({ name, role, healthPost, hours, status, statusLabel, phone }) => `
+    <tr>
+      <td><strong>${name}</strong></td>
+      <td>${role}</td>
+      <td>${healthPost}</td>
+      <td>${hours}</td>
+      <td>
+        <span class="status-pill ${status === "on-duty" ? "status-on-duty" : "status-on-call"}">
+          ${statusLabel}
+        </span>
+      </td>
+      <td><a href="tel:${phone}" class="call-btn">📞 ${phone}</a></td>
+    </tr>
+  `).join("");
+};
 
+document.getElementById("staffSearch")?.addEventListener("input", renderStaffLog);
+document.getElementById("staffStatusFilter")?.addEventListener("change", renderStaffLog);
 
-
-
-
-
-
+renderStaffLog();
