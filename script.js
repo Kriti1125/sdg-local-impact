@@ -255,3 +255,73 @@ categoryFilter.addEventListener("change", updatePage);
 sortSelect.addEventListener("change", updatePage);
 
 loadHealthPosts();
+const staffDutyData = [
+  {
+    name: "ANM Midwife (On-Call)",
+    role: "ANM Midwife (Childbirth On-Call)",
+    healthPost: "Chapali Bhadrakali Health Post (Ward 2)",
+    hours: "16 hrs/day Birthing On-Call",
+    status: "on-call",
+    statusLabel: "On-Call (Birthing)",
+    phone: "01-4371234"
+  },
+  {
+    name: "Health Assistant (OPD)",
+    role: "Health Assistant (HA)",
+    healthPost: "Chapali Bhadrakali Health Post (Ward 2)",
+    hours: "10:00 AM - 4:00 PM (Sun-Fri)",
+    status: "on-duty",
+    statusLabel: "On Duty (OPD)",
+    phone: "01-4371234"
+  },
+  {
+    name: "Medical Officer (OPD)",
+    role: "Medical Officer",
+    healthPost: "Budhanilkantha Health Post (Ward 3)",
+    hours: "10:00 AM - 3:00 PM (Sun-Fri)",
+    status: "on-duty",
+    statusLabel: "On Duty (OPD)",
+    phone: "01-4371234"
+  },
+  {
+    name: "ANM Staff (Delivery & Vaccine)",
+    role: "ANM Staff",
+    healthPost: "Budhanilkantha Health Post (Ward 3)",
+    hours: "10:00 AM - 4:00 PM + Birthing On-Call",
+    status: "on-call",
+    statusLabel: "On-Call (Birthing)",
+    phone: "01-4371234"
+  },
+  {
+    name: "Health Assistant (OPD)",
+    role: "Health Assistant (HA)",
+    healthPost: "Khadka Bhadrakali Health Post (Ward 4)",
+    hours: "10:00 AM - 4:00 PM (Sun-Fri)",
+    status: "on-duty",
+    statusLabel: "On Duty (OPD)",
+    phone: "102"
+  }
+];
+
+const renderStaffLog = () => {
+  const tbody = document.getElementById("staffLogBody");
+  if (!tbody) return;
+
+  const searchTerm = document.getElementById("staffSearch").value.toLowerCase();
+  const statusFilter = document.getElementById("staffStatusFilter").value;
+
+  const filtered = staffDutyData.filter(({ name, role, healthPost, status }) => {
+    const matchesSearch =
+      name.toLowerCase().includes(searchTerm) ||
+      role.toLowerCase().includes(searchTerm) ||
+      healthPost.toLowerCase().includes(searchTerm);
+    const matchesStatus = statusFilter === "all" || status === statusFilter;
+    return matchesSearch && matchesStatus;
+  })
+
+
+
+
+
+
+

@@ -109,7 +109,7 @@ h2 {
   gap: 0.25rem;
 }
 
-/* Summary & Controls */
+
 .summary-panel {
   background-color: var(--surface);
   border-left: 4px solid var(--primary);
@@ -282,7 +282,6 @@ textarea {
   color: #ffffff;
 }
 
-/* Tablet (768px) */
 @media (min-width: 768px) {
   .navbar {
     flex-direction: row;
@@ -307,7 +306,7 @@ textarea {
   }
 }
 
-/* Desktop (1280px) */
+
 @media (min-width: 1280px) {
   .hero h1 {
     font-size: 2.2rem;
@@ -317,3 +316,63 @@ textarea {
     grid-template-columns: repeat(3, 1fr);
   }
 }
+Log Section */
+.staff-log-section {
+  max-width: 1200px;
+  margin: 2.5rem auto;
+  padding: 0 1rem;
+  color: #2d3748;
+}
+
+.staff-log-section h2 {
+  font-size: 1.35rem;
+  margin-bottom: 1rem;
+  color: #1a202c;
+}
+
+.summary-banner {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-left: 4px solid #48bb78;
+  border-radius: 8px;
+  padding: 0.85rem 1.2rem;
+  margin-bottom: 1.25rem;
+  font-size: 0.9rem;
+}
+
+.summary-banner a {
+  color: #2f855a;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.controls-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.control-group {
+  flex: 1;
+  min-width: 240px;
+  display: flex;
+  flex-direction: column;
+}
+
+.control-group label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+.control-group input,
+.control-group select {
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #cbd5e0;
+  border-radius: 6px;
+  background-color: #ffffff;
+  font-size: 0.9rem;
+}
+
+.table-cont

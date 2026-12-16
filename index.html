@@ -24,7 +24,7 @@
   </header>
 
   <main>
-    <!-- Community Info Box Based on Field Notes -->
+
     <section id="info-note" class="info-banner" aria-label="How Local Health Posts Operate">
       <h2>How Local Health Posts Operate</h2>
       <div class="info-grid">
@@ -43,7 +43,6 @@
       </div>
     </section>
 
-    <!-- Health Post Directory -->
     <section id="directory" class="directory-section">
       <h2>Health Posts, Duty Staff &amp; Vaccine Schedules</h2>
 
@@ -81,7 +80,7 @@
       <p id="status-message" class="status-message" role="status"></p>
     </section>
 
-    <!-- Community Complaints, Suggestions & Duty Updates Form -->
+    
     <section id="feedback" class="form-section">
       <h2>Complaints, Suggestions &amp; Health Post Updates</h2>
       <p class="section-note">Share complaints about missing vaccine info, absent duty staff, or add a Health Post update for your ward.</p>
@@ -123,6 +122,25 @@
         <button type="submit" class="btn-primary">Submit &amp; Display</button>
       </form>
     </section>
+    <section class="staff-log-section">
+      <h2>On-Duty Health Staff & Emergency Contact Log</h2>
+
+      <div class="summary-banner">
+        <span><strong>Emergency Ambulance:</strong> <a href="tel:102">102</a></span> |
+        <span><strong>Municipal Health Desk:</strong> <a href="tel:+977014371234">01-4371234</a></span> |
+        <span><strong>Note:</strong> Health posts handle childbirth on-call only; call 102 for general emergencies.</span>
+      </div>
+
+      <div class="controls-row">
+        <div class="control-group">
+          <label for="staffSearch">Search staff, role, or ward</label>
+          <input type="text" id="staffSearch" placeholder="e.g. ANM, Medical Officer, Ward 3...">
+        </div>
+        <div class="control-group">
+          <label for="staffStatusFilter">Filter by Duty Status</label>
+          <select id="staffStatusFilter">
+            <option value="all">All Staff</option>
+            <option value="on-duty">Currently On Duty (OPD)</option>
   </main>
 
   <footer class="site-footer">
