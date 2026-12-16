@@ -1,0 +1,16 @@
+form_no,date,facility_name,ward_tole,type,days_per_week,hours_per_day,opd_fee_npr,on_duty_staff,asked,how
+F01,2026-12-06,Chapali Bhadrakali Health Post,Ward 2 Budhanilkantha,General OPD Health Post,6,6,0,Health Assistant (HA),health assistant,visit
+F02,2026-12-06,Budhanilkantha Health Post,Ward 3 Budhanilkantha,General OPD Health Post,6,5,0,Medical Officer (OPD),medical officer,visit
+F03,2026-12-07,Khadka Bhadrakali Health Post,Ward 4 Budhanilkantha,General OPD Health Post,6,6,0,Health Assistant (HA),health assistant,visit
+F04,2026-12-07,Dhapasi Health Post,Ward 6 Tokha,General OPD Health Post,6,6,0,Medical Officer (Mon/Wed) & HA,health assistant,visit
+F05,2026-12-08,Bansbari Health Post,Ward 3 Maharajgunj,Immunization & OPD Health Post,6,6,0,Health Assistant & Immunization Nurse,immunization nurse,visit
+F06,2026-12-08,Gokarna Health Post,Ward 4 Gokarneshwor,Birthing & OPD Health Post,6,6,0,Health Assistant & On-Duty ANM Midwife,ANM nurse,phone (municipal line)
+F07,2026-12-09,Jorpati Health Post,Ward 5 Gokarneshwor,General OPD Health Post,6,6,0,Health Assistant (HA),ward office staff,visit
+F08,2026-12-09,Sundarijal Health Post,Ward 1 Gokarneshwor,Birthing & OPD Health Post,6,6,0,Health Assistant & ANM Midwife,ANM nurse,phone (municipal line)
+F09,2026-12-10,Baluwatar Health Post,Ward 4 Kathmandu,Immunization & OPD Health Post,6,6,0,Health Assistant & Immunization Nurse,health assistant,visit
+F10,2026-12-10,Mahankal Urban Health Clinic,Ward 6 Kathmandu,General OPD Health Post,6,6,0,Health Assistant (HA),health assistant,visit
+F11,2026-12-11,Kapan Health Post,Ward 10 Budhanilkantha,Immunization & OPD Health Post,6,6,0,Health Assistant & ANM Nurse,ANM nurse,visit
+F12,2026-12-11,Chunikhel Health Post,Ward 13 Budhanilkantha,Birthing & OPD Health Post,6,6,0,Medical Officer & ANM Midwife,ward office staff,phone (municipal line)
+F13,2026-12-12,Bishnu Budhanilkantha Urban Clinic,Ward 1 Budhanilkantha,General OPD Health Post,6,5,0,Health Assistant (HA),health assistant,visit
+F14,2026-12-12,Tokha Chandeshwori Health Post,Ward 2 Tokha,Birthing & OPD Health Post,6,6,0,Medical Officer & ANM Midwife,medical officer,phone (municipal line)
+F15,2026-12-13,Nayapati Health Post,Ward 1 Gokarneshwor,General OPD Health Post,6,6,0,Health Assistant (HA),health assistant,phone (municipal line)
