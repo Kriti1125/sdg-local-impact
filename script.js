@@ -78,7 +78,7 @@ const renderSummary = (items) => {
   summaryPanel.textContent = `Showing ${items.length} Health Posts | Average Open Hours: ${avgHours} hrs/day | Childbirth On-Call Health Posts: ${birthingCount}`;
 };
 
-// 4. Render Health Post & feedback cards
+
 const renderCards = (items) => {
   if (items.length === 0) {
     cardsContainer.innerHTML = "";
