@@ -9,8 +9,10 @@
     "doctorOnDuty": "Health Assistant (10 AM - 4 PM) & On-Duty ANM Midwife",
     "vaccineSchedule": "Childhood Immunization & Polio: 15th of every Nepali month",
     "serviceScope": "On-duty ANM staff respond to childbirth/delivery cases only; does not admit other emergencies.",
-    "image": "images/chapali-health-post.jpg",
+    "image": "images/facility-1.jpg",
     "mapUrl": "https://google.com"
+      
+
   },
   {
     "id": 2,
