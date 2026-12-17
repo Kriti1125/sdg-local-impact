@@ -430,5 +430,12 @@ table-container {
   font-weight: 600;
   font-size: 0.85rem;
 }
+.card-photo {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 0.75rem;
+}
 
 
