@@ -11,7 +11,7 @@ Used at each health post between 5 and 15 December 2026. One form per health pos
 6. On those days, for about how many hours per day is OPD open?: __
 7. What is the OPD ticket / consultation fee? (write 0 if free): Rs __
 8. Which staff are on duty and what are the monthly vaccine/campaign dates?: ______________________
-9. Does this facility have an ambulance or Used at each health post between 5 and 15 December 2026. One form per health post. Ask the person in charge (Health Assistant, Medical Officer, ANM nurse, or ward office staff). Say who you are and why you are asking. Do not write down private phone numbers.
+9. Does this facility have an ambulance or Used at each health post between 5 and 15 December 2026. 
 
 ## Part 1. About the health post (fill by looking)
 1. Name of the health post (as local people call it): ______________________
